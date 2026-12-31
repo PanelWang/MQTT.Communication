@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MQTT.ClientApp/MQTT.ClientApp.csproj" />
+  <Project Path="MQTT.ServerApp/MQTT.ServerApp.csproj" />
+</Solution>
